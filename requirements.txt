@@ -150,7 +150,7 @@ rank-bm25==0.2.2
 ray==2.49.2
 referencing==0.36.2
 regex==2025.9.18
-requests==2.32.4
+requests==2.33.0
 rich==13.9.4
 rich-toolkit==0.15.1
 rignore==0.6.4
