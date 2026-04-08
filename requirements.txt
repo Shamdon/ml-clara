@@ -181,7 +181,7 @@ torchaudio==2.8.0+cu118
 torchdata==0.11.0
 torchvision==0.21.0+cu118
 tqdm==4.66.5
-transformers==4.56.2
+transformers==5.0.0rc3
 triton==3.2.0
 typer==0.12.5
 types-requests==2.32.4.20250913
