@@ -140,7 +140,7 @@ pycparser==2.23
 pydantic==2.11.9
 pydantic-extra-types==2.10.5
 pydantic_core==2.33.2
-python-dotenv==1.1.1
+python-dotenv==1.2.2
 python-json-logger==3.3.0
 python-multipart==0.0.20
 pytorch-triton-rocm==3.2.0
