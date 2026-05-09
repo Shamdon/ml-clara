@@ -47,7 +47,7 @@ fsspec==2024.9.0
 ftfy==6.3.1
 gguf==0.10.0
 gitdb==4.0.12
-GitPython==3.1.45
+GitPython==3.1.50
 h11==0.16.0
 hf-xet==1.1.10
 hjson==3.1.0
